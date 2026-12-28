@@ -37,6 +37,7 @@ bool makeMove(int position) {
 }
 
 bool checkWin() {
+    // Checks all possible winning combinations for the current player.
     int wins[8][3] = {
         {0, 1, 2},
         {3, 4, 5},
