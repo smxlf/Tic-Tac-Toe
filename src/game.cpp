@@ -6,7 +6,7 @@ using namespace std;
 
 char board[9];
 char currentPlayer = 'X';
-
+// Initializes the game state and sets the first player.
 void initializeBoard() {
     for (int i = 0; i < 9; i++) {
         board[i] = '1' + i;
