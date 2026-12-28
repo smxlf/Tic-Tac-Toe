@@ -14,6 +14,7 @@ void initializeBoard() {
 }
 
 void displayBoard() {
+    // Displays the current state of the game board.
     cout << "\n";
     cout << " " << board[0] << " | " << board[1] << " | " << board[2] << endl;
     cout << "---+---+---" << endl;
